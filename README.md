@@ -4,6 +4,9 @@ Sitio web oficial y catálogo digital interactivo de **De Todo Un Poco**, almac�
 
 🌐 **Sitio Web en Vivo:** [detodounpocoareco.com.ar](https://detodounpocoareco.com.ar)
 
+> [!WARNING]
+> **Estado del Sitio:** La página se encuentra actualmente **activa y funcional**, pero está en **mantenimiento de forma temporal e indefinida**.
+
 ---
 
 ## 📋 Descripción del Proyecto
