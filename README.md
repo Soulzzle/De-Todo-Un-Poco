@@ -4,6 +4,9 @@ Sitio web oficial y catálogo digital interactivo de **De Todo Un Poco**, almac�
 
 🌐 **Sitio Web en Vivo:** [detodounpocoareco.com.ar](https://detodounpocoareco.com.ar)
 
+> [!WARNING]
+> **Estado del Sitio:** La página se encuentra actualmente **activa y funcional**, pero está en **mantenimiento de forma temporal e indefinida**.
+
 ---
 
 ## 📋 Descripción del Proyecto
@@ -30,7 +33,7 @@ El catálogo utiliza **Google Sheets como CMS headless (gestor de contenidos)**,
 - **Diseño Mobile-First & Drawer:** Menú de navegación lateral deslizante y panel de filtros colapsable optimizado para pantallas táctiles con indicador de filtros activos.
 
 ### 🌓 Modo Oscuro / Claro (Dark Mode)
-- Interruptor deslizante animado con iconos de Sol y Luna.
+- Interruptor deslizante.
 - Paleta cromática optimizada y contrastes accesibles en ambos temas.
 - Persistencia de la preferencia del usuario mediante `localStorage`.
 
@@ -38,27 +41,6 @@ El catálogo utiliza **Google Sheets como CMS headless (gestor de contenidos)**,
 - Carga diferida de imágenes (`loading="lazy"`) y fallbacks automáticos en caso de enlaces rotos.
 - Estructura HTML5 semántica y jerarquía de encabezados optimizada.
 - Metadatos configurados para visualización adecuada en dispositivos móviles.
-
----
-
-## 🛠️ Tecnologías Utilizadas
-
-- **HTML5:** Estructura semántica, accesible y compatible con estándares modernos.
-- **CSS3:**
-  - Variables CSS (Custom Properties) para temas Claro/Oscuro dinámicos.
-  - Maquetación flexible con CSS Grid y Flexbox.
-  - Media queries para diseño 100% adaptable a celulares, tablets y computadoras de escritorio.
-  - Transiciones y micro-interacciones suaves.
-- **JavaScript (Vanilla ES6+):**
-  - Consumo asíncrono con `async/await` y `Fetch API`.
-  - Parser personalizado de CSV a JSON (`csvToJson`).
-  - Manipulación eficiente del DOM.
-  - Manejo de estado de filtros, búsqueda y paginación.
-  - `URLSearchParams` para navegación por parámetros.
-  - `localStorage` para persistencia del tema visual.
-- **Google Sheets API / CSV Export:** Base de datos liviana y autoadministrable.
-- **Google Fonts:** Tipografías *Roboto*, *Roboto Slab* y *SN Pro*.
-- **GitHub Pages + CNAME:** Alojamiento y despliegue continuo con dominio personalizado.
 
 ---
 
@@ -87,26 +69,6 @@ El catálogo utiliza **Google Sheets como CMS headless (gestor de contenidos)**,
 │
 └── images/                     # Logotipos, íconos de categorías y recursos visuales
 ```
-
----
-
-## 📊 Estructura de la Planilla de Productos (Google Sheets)
-
-Para alimentar el catálogo, la planilla de Google Sheets cuenta con las siguientes columnas:
-
-| Columna | Descripción | Ejemplo |
-| :--- | :--- | :--- |
-| `id` | Identificador único del producto | `101` |
-| `nombre` | Nombre del producto | `Almendras Non Pareil 250g` |
-| `categoria` | Categoría principal | `Frutos Secos` |
-| `precio` | Precio actual en ARS | `3500` |
-| `descripcion` | Detalle, presentación o ingredientes | `Almendras seleccionadas de primera calidad.` |
-| `imagen` | Nombre de archivo local o URL externa | `almendras.jpg` o `https://...` |
-| `sintacc` | Indica si es apto celíaco (`si` / `no`) | `si` |
-| `sinazucar` | Indica si no contiene azúcar agregada (`si` / `no`) | `si` |
-| `vegano` | Indica si es apto vegano (`si` / `no`) | `si` |
-| `destacado` | Muestra el producto en la portada (`si` / `no`) | `si` |
-| `nuevo` | Muestra el producto en sección novedades (`si` / `no`) | `si` |
 
 ---
 
